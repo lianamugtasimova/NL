@@ -15,7 +15,7 @@
 |---|---|---|
 | 05 | [Кольцо из полевых домино](02-algorithms/05-lisp/README.md) · рекурсия | Lisp |
 | 06 | [Общие предки двух гербарных линий](02-algorithms/06-ocaml/README.md) · рекурсия | OCaml |
-| 07 | [Потерянная этикетка в штативе](02-algorithms/07-ada/README.md) | Ada |
+| 07 | [Выдача этикеток по порядку](02-algorithms/07-ada/README.md) | Ada |
 | 08 | [Глубина опустевшего водоёма](02-algorithms/08-julia/README.md) | Julia |
 
 ## Ввод и вывод в консоль и файл
